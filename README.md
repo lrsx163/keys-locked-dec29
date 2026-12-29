@@ -6,6 +6,8 @@
 
 The Spare Gets a Name — a one-sentence excuse in the keys' own jealous voice: the spare under the mat is the lifesaver, they are the ones who get yelled for, so tonight you learn his name. The program writes that single sentence to `/output/entry.txt`.
 
+The joke is the keys' petty workplace grievance: praise goes to the spare, blame goes to them, and locking you out is how they force an introduction.
+
 ## Run it
 
 ```sh
